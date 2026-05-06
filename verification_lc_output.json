@@ -1,0 +1,237 @@
+{
+  "loanId": "loan_123",
+  "loanName": "Test LC Loan",
+  "bankName": "Test Bank",
+  "facilityType": "Term Loan",
+  "sanctionedAmount": 1000000,
+  "netLoanComponent": 1000000,
+  "roi": 12,
+  "tenure": 12,
+  "monthlyStatements": [
+    {
+      "month": "2023-04-20",
+      "opening": 800000,
+      "withdrawal": 800000,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-05-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-06-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-07-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-08-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-09-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-10-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-11-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2023-12-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2024-01-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2024-02-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 0,
+      "repayment": 8000,
+      "outstandingEnd": 800000
+    },
+    {
+      "month": "2024-03-20",
+      "opening": 800000,
+      "withdrawal": 0,
+      "interest": 8000,
+      "principalPaid": 800000,
+      "repayment": 808000,
+      "outstandingEnd": 0
+    }
+  ],
+  "statementsByFinancialYear": {
+    "2023-24": [
+      {
+        "month": "2023-04-20",
+        "opening": 800000,
+        "withdrawal": 800000,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-05-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-06-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-07-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-08-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-09-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-10-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-11-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2023-12-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2024-01-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2024-02-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 0,
+        "repayment": 8000,
+        "outstandingEnd": 800000
+      },
+      {
+        "month": "2024-03-20",
+        "opening": 800000,
+        "withdrawal": 0,
+        "interest": 8000,
+        "principalPaid": 800000,
+        "repayment": 808000,
+        "outstandingEnd": 0
+      }
+    ]
+  },
+  "summary": {
+    "totalInterest": 96000,
+    "totalRepayment": 896000,
+    "closingOutstanding": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "2023-24": {
+    "principalRepayment": {
+      "newLoans": 1200000,
+      "total": 0
+    },
+    "interestRepayment": {
+      "interest": 120000,
+      "total": 120000
+    },
+    "liabilityAnalysis": {
+      "currentLiabilities": 120000,
+      "longTermLiabilities": 1200000,
+      "loanOutstanding": 1200000,
+      "interestPayableNext12Months": 120000
+    }
+  },
+  "2024-25": {
+    "principalRepayment": {
+      "newLoans": 0,
+      "total": 0
+    },
+    "interestRepayment": {
+      "interest": 120000,
+      "total": 120000
+    },
+    "liabilityAnalysis": {
+      "currentLiabilities": 1200000,
+      "longTermLiabilities": 0,
+      "loanOutstanding": 1200000,
+      "interestPayableNext12Months": 0
+    }
+  }
+}

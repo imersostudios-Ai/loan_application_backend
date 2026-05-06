@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+*.json
+!package.json
+!package-lock.json
+!loan-tracking-a46ac-firebase.json
+.git
+.gitignore
+README.md
+QUICKSTART.md
+FIREBASE_AUTH_SETUP.md
+artifacts/
+brain/
+*.log
+.vscode
+.idea
